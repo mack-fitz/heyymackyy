@@ -1334,7 +1334,7 @@
    "kind": "video",
    "caption": "came for the view. stayed for the nap",
    "zernio_post_id": "6b02efd44a6b6fbf7786a520",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/FoxyAI_Video_b4cf1d8d-e604-4fd1-9314-e00514c92577.mp4",
    "video_edit": "no trim (motion from the first frame); stream copy 720x1280 30fps, faststart",
    "media_url": "https://media.zernio.com/media/1795354248442_72c68206c3a55773_heyymackyy_rooftop_20261124.mp4",
@@ -1347,7 +1347,7 @@
    "kind": "video",
    "caption": "came for the view. stayed for the nap",
    "zernio_post_id": "6b02efd44a6b6fbf7786a520",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/FoxyAI_Video_b4cf1d8d-e604-4fd1-9314-e00514c92577.mp4",
    "video_edit": "no trim (motion from the first frame); stream copy 720x1280 30fps, faststart",
    "media_url": "https://media.zernio.com/media/1795354248442_72c68206c3a55773_heyymackyy_rooftop_20261124.mp4",
@@ -1356,7 +1356,14 @@
    "ig_media": "reel",
    "ig_reel_url": "https://media.zernio.com/media/1795354248442_72c68206c3a55773_heyymackyy_rooftop_20261124.mp4",
    "music": null,
-   "ig_ai_label": false
+   "ig_ai_label": false,
+   "stats": {
+    "views": 612,
+    "reach": 397,
+    "likes": 3,
+    "skip_rate": 37,
+    "avg_watch_s": 4.5
+   }
   },
   {
    "date": "2026-11-25",
