@@ -1374,12 +1374,13 @@
    "kind": "video",
    "caption": "they said touch grass. i went a little overboard",
    "zernio_post_id": "6b0440690ceb56e95d45f812",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/FoxyAI_Video_165ef85c-5fcd-40d3-b20a-95646f464c73.mp4",
    "video_edit": "footage was sideways: rotated 90deg CCW (transpose=2), fit onto a blurred 1080x1920 frame; H.264 CRF 17 30fps, faststart; no trim (motion from the first frame)",
    "media_url": "https://media.zernio.com/media/1795440631902_898f3274827d3804_heyymackyy_meadow_20261125.mp4",
    "note": "Mack's AI video (mountain meadow selfie, beige tank, gold bracelet); 10 s, original audio. Last unused video.",
-   "platform": "twitter"
+   "platform": "twitter",
+   "stats_note": "X analytics not enabled in Zernio"
   },
   {
    "date": "2026-11-25",
@@ -1390,7 +1391,7 @@
    "kind": "video",
    "caption": "they said touch grass. i went a little overboard",
    "zernio_post_id": "6b0440690ceb56e95d45f812",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/FoxyAI_Video_165ef85c-5fcd-40d3-b20a-95646f464c73.mp4",
    "video_edit": "footage was sideways: rotated 90deg CCW (transpose=2), fit onto a blurred 1080x1920 frame; H.264 CRF 17 30fps, faststart; no trim (motion from the first frame)",
    "media_url": "https://media.zernio.com/media/1795440631902_898f3274827d3804_heyymackyy_meadow_20261125.mp4",
@@ -1399,7 +1400,14 @@
    "ig_media": "reel",
    "ig_reel_url": "https://media.zernio.com/media/1795440631902_898f3274827d3804_heyymackyy_meadow_20261125.mp4",
    "music": null,
-   "ig_ai_label": false
+   "ig_ai_label": false,
+   "stats": {
+    "views": 186,
+    "reach": 160,
+    "likes": 1,
+    "skip_rate": 62,
+    "avg_watch_s": 3.6
+   }
   }
  ]
 }
