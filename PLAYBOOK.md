@@ -27,7 +27,26 @@ different Zernio profile, different repo, different voice. Never cross-post or m
 - Never explicit. If an image looks explicit (nudity, sexual pose), do not post it; list it in the
   message for Mack.
 
-## Pace and timing (Mountain time) — Mack, Oct 29, FINAL (replaces 3/day and 2/day)
+## WEEKLY FOLDERS + CADENCE (Mack, Sun Nov 29 — OUTRANKS everything below that conflicts)
+- **Weekly folders** replace "Claude writes captions / picks the next video". Each week's posts are in Dropbox
+  `/abmclip/week N <m-d>` (first: `/abmclip/week 1 11-30` = Mon Nov 30 – Sun Dec 6). Files are `<n> - <caption>.mp4`:
+  n = posting order (1 = Monday … 7 = Sunday); caption = text after `<n> - ` with the extension removed, EXACTLY as she
+  wrote it (spelling, punctuation, caps, emoji). NEVER write or change captions any more (the Voice section is retired).
+  Post day n's video on that weekday. Always use the NEWEST week folder; a new folder's day 1 is the Monday in its name.
+  `/abmclip/stockpile` and the loose FoxyAI_* files are NOT the queue: never post them unless Mack says so. If a week has
+  no folder by Sunday, tell her (don't fill from stockpile). Track each folder's days in state/videos.json `weeks`.
+- **Cadence:** ONE post a day, same video + same caption on X and Instagram, MIDDAY 11:00am–2:00pm MT (vary the minute;
+  replaces the 6–8pm evening slot). Keep the next 3 days scheduled. Anything else scheduled on a day that has a weekly
+  video gets deleted (weekly video wins); a weekly post outside 11am–2pm gets moved into it. Never the same video twice
+  on the same account. If today's window has passed when scheduling today's post, post it ASAP today.
+- **Video handling:** her file as the IG Reel (shareToFeed true) and the X video; vertical, highest quality, no added
+  text; look at frames + AI check (obviously broken = don't post, tell Mack which file, don't swap). Trim only dead
+  time in the first ~1–2 s if there's no motion. X needs H.264 SDR (re-encode once if needed). No AI label on IG.
+- **Upload:** clips relay links mode (inbox/relay_links.tsv, `#branch scratch/heyymackyy-<mmdd>`, Dropbox download_link
+  URLs) → presigned URL per file → clips inbox/zupload.tsv → wait for "zupload done" + 200 → publicUrl in the post →
+  posts_get to verify → delete the scratch branch (push clips inbox/relay.txt `#delete scratch/heyymackyy-<mmdd>`).
+
+## Pace and timing (Mountain time) — Mack, Oct 29 (HISTORY where it conflicts with the section above)
 - ONE post a day, in the evening between 6:00pm and 8:00pm MT. Vary the minute. No morning posts.
   If more than one post per day per account is ever scheduled, keep the evening one and delete the
   extras so those images go back in the pool.

@@ -1,5 +1,5 @@
 {
- "note": "Mack's AI videos from /abmclip, one a day (all-videos week). Unposted files live in the 'Fetch inbox media' commit 158459b405e27205a122485f0be4d16263ec7e4f under inbox/media/ (git fetch --depth 1 origin 158459b405e27205a122485f0be4d16263ec7e4f). Order = planned next days.",
+ "note": "Weekly folders (Mack, Nov 29): /abmclip/week N <m-d>, files '<n> - <caption>.mp4', n=1 Mon..7 Sun. 'weeks' tracks each folder's days; 'used' = older FoxyAI videos.",
  "fetch_commit": "158459b405e27205a122485f0be4d16263ec7e4f",
  "queue": [],
  "used": {
@@ -15,5 +15,57 @@
   "FoxyAI_Video_f78096c0-5197-45a2-8323-8089cee0392d.mp4": "2026-11-23",
   "FoxyAI_Video_b4cf1d8d-e604-4fd1-9314-e00514c92577.mp4": "2026-11-24",
   "FoxyAI_Video_165ef85c-5fcd-40d3-b20a-95646f464c73.mp4": "2026-11-25"
+ },
+ "weeks": {
+  "week 1 11-30": {
+   "start": "2026-11-30",
+   "days": {
+    "1": {
+     "file": "1 - been workin.mp4",
+     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHJA",
+     "date": "2026-11-30",
+     "zernio": "6b0d7a35ea2f07282e0863c9",
+     "status": "scheduled"
+    },
+    "2": {
+     "file": "2 - swish swish bish.mp4",
+     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHJQ",
+     "date": "2026-12-01",
+     "zernio": "6b0d7a3ea966152efa79a806",
+     "status": "scheduled"
+    },
+    "3": {
+     "file": "3 - ren faire!.mp4",
+     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHIw",
+     "date": "2026-12-02",
+     "zernio": "6b0d7a40ac21f919f19cd0de",
+     "status": "scheduled"
+    },
+    "4": {
+     "file": "4 - omg so bouncy lol.mp4",
+     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHMw",
+     "date": "2026-12-03",
+     "status": "pending"
+    },
+    "5": {
+     "file": "5 - should i try another one?.mp4",
+     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHJw",
+     "date": "2026-12-04",
+     "status": "pending"
+    },
+    "6": {
+     "file": "6 - oh hey.mp4",
+     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHKw",
+     "date": "2026-12-05",
+     "status": "pending"
+    },
+    "7": {
+     "file": "7 - be my jason?.mp4",
+     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHMQ",
+     "date": "2026-12-06",
+     "status": "pending"
+    }
+   }
+  }
  }
 }
