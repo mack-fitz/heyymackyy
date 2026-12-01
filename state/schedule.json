@@ -1155,7 +1155,7 @@
     "thumbs/video_97bd6933.jpg"
    ],
    "kind": "video",
-   "caption": "pétanque you very much",
+   "caption": "p\u00e9tanque you very much",
    "zernio_post_id": "6afc58abbceb2de35945abd8",
    "status": "published",
    "video": "abmclip/FoxyAI_Video_97bd6933-2487-4fa5-aa4d-fe40af21a236.mp4",
@@ -1171,7 +1171,7 @@
     "thumbs/video_97bd6933.jpg"
    ],
    "kind": "video",
-   "caption": "pétanque you very much",
+   "caption": "p\u00e9tanque you very much",
    "zernio_post_id": "6afc58abbceb2de35945abd8",
    "status": "published",
    "video": "abmclip/FoxyAI_Video_97bd6933-2487-4fa5-aa4d-fe40af21a236.mp4",
@@ -1444,7 +1444,7 @@
    "kind": "video",
    "caption": "been workin",
    "zernio_post_id": "6b0d7a35ea2f07282e0863c9",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/1 - been workin.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 1,
@@ -1462,7 +1462,7 @@
    "kind": "video",
    "caption": "been workin",
    "zernio_post_id": "6b0d7a35ea2f07282e0863c9",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/1 - been workin.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 1,
@@ -1552,6 +1552,46 @@
    "platform": "instagram",
    "ig_media": "reel",
    "ig_reel_url": "https://media.zernio.com/media/1796045281759_fe95834f0a0e6f74_heyymackyy_w1_3.mp4",
+   "ig_ai_label": false,
+   "music": null
+  },
+  {
+   "date": "2026-12-03",
+   "time_mt": "12:53",
+   "images": [
+    "thumbs/video_w1d4.jpg"
+   ],
+   "kind": "video",
+   "caption": "omg so bouncy lol",
+   "zernio_post_id": "6b0ecb70646e3f4e6475bbe4",
+   "status": "scheduled",
+   "video": "abmclip/week 1 11-30/4 - omg so bouncy lol.mp4",
+   "week_folder": "week 1 11-30",
+   "week_day": 4,
+   "video_edit": "none (her file as uploaded: H.264 SDR 720x1280, motion from first frame, original audio)",
+   "media_url": "https://media.zernio.com/media/1796131634944_9f861f014554b64b_heyymackyy_w1_4.mp4",
+   "note": "Weekly folder day 4: black bikini on a safari-truck bench; 9.7 s. Caption = file name.",
+   "platform": "twitter"
+  },
+  {
+   "date": "2026-12-03",
+   "time_mt": "12:53",
+   "images": [
+    "thumbs/video_w1d4.jpg"
+   ],
+   "kind": "video",
+   "caption": "omg so bouncy lol",
+   "zernio_post_id": "6b0ecb70646e3f4e6475bbe4",
+   "status": "scheduled",
+   "video": "abmclip/week 1 11-30/4 - omg so bouncy lol.mp4",
+   "week_folder": "week 1 11-30",
+   "week_day": 4,
+   "video_edit": "none (her file as uploaded: H.264 SDR 720x1280, motion from first frame, original audio)",
+   "media_url": "https://media.zernio.com/media/1796131634944_9f861f014554b64b_heyymackyy_w1_4.mp4",
+   "note": "Weekly folder day 4: black bikini on a safari-truck bench; 9.7 s. Caption = file name.",
+   "platform": "instagram",
+   "ig_media": "reel",
+   "ig_reel_url": "https://media.zernio.com/media/1796131634944_9f861f014554b64b_heyymackyy_w1_4.mp4",
    "ig_ai_label": false,
    "music": null
   }
