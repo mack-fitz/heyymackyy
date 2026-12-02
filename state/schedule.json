@@ -1155,7 +1155,7 @@
     "thumbs/video_97bd6933.jpg"
    ],
    "kind": "video",
-   "caption": "p\u00e9tanque you very much",
+   "caption": "pétanque you very much",
    "zernio_post_id": "6afc58abbceb2de35945abd8",
    "status": "published",
    "video": "abmclip/FoxyAI_Video_97bd6933-2487-4fa5-aa4d-fe40af21a236.mp4",
@@ -1171,7 +1171,7 @@
     "thumbs/video_97bd6933.jpg"
    ],
    "kind": "video",
-   "caption": "p\u00e9tanque you very much",
+   "caption": "pétanque you very much",
    "zernio_post_id": "6afc58abbceb2de35945abd8",
    "status": "published",
    "video": "abmclip/FoxyAI_Video_97bd6933-2487-4fa5-aa4d-fe40af21a236.mp4",
@@ -1484,7 +1484,7 @@
    "kind": "video",
    "caption": "swish swish bish",
    "zernio_post_id": "6b0d7a3ea966152efa79a806",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/2 - swish swish bish.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 2,
@@ -1502,7 +1502,7 @@
    "kind": "video",
    "caption": "swish swish bish",
    "zernio_post_id": "6b0d7a3ea966152efa79a806",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/2 - swish swish bish.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 2,
@@ -1592,6 +1592,46 @@
    "platform": "instagram",
    "ig_media": "reel",
    "ig_reel_url": "https://media.zernio.com/media/1796131634944_9f861f014554b64b_heyymackyy_w1_4.mp4",
+   "ig_ai_label": false,
+   "music": null
+  },
+  {
+   "date": "2026-12-04",
+   "time_mt": "12:16",
+   "images": [
+    "thumbs/video_w1d5.jpg"
+   ],
+   "kind": "video",
+   "caption": "should i try another one?",
+   "zernio_post_id": "6b101d246a5ab0ecfc25eb08",
+   "status": "scheduled",
+   "video": "abmclip/week 1 11-30/5 - should i try another one?.mp4",
+   "week_folder": "week 1 11-30",
+   "week_day": 5,
+   "video_edit": "none (her file as uploaded: H.264 SDR 720x1280, motion from first frame, original audio)",
+   "media_url": "https://media.zernio.com/media/1796218050256_33245f0a6515f6b2_heyymackyy_w1_5.mp4",
+   "note": "Weekly folder day 5: red bikini, golf swing on a lake dock; 13 s. Caption = file name.",
+   "platform": "twitter"
+  },
+  {
+   "date": "2026-12-04",
+   "time_mt": "12:16",
+   "images": [
+    "thumbs/video_w1d5.jpg"
+   ],
+   "kind": "video",
+   "caption": "should i try another one?",
+   "zernio_post_id": "6b101d246a5ab0ecfc25eb08",
+   "status": "scheduled",
+   "video": "abmclip/week 1 11-30/5 - should i try another one?.mp4",
+   "week_folder": "week 1 11-30",
+   "week_day": 5,
+   "video_edit": "none (her file as uploaded: H.264 SDR 720x1280, motion from first frame, original audio)",
+   "media_url": "https://media.zernio.com/media/1796218050256_33245f0a6515f6b2_heyymackyy_w1_5.mp4",
+   "note": "Weekly folder day 5: red bikini, golf swing on a lake dock; 13 s. Caption = file name.",
+   "platform": "instagram",
+   "ig_media": "reel",
+   "ig_reel_url": "https://media.zernio.com/media/1796218050256_33245f0a6515f6b2_heyymackyy_w1_5.mp4",
    "ig_ai_label": false,
    "music": null
   }
