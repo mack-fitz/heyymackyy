@@ -1524,7 +1524,7 @@
    "kind": "video",
    "caption": "ren faire!",
    "zernio_post_id": "6b0d7a40ac21f919f19cd0de",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/3 - ren faire!.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 3,
@@ -1542,7 +1542,7 @@
    "kind": "video",
    "caption": "ren faire!",
    "zernio_post_id": "6b0d7a40ac21f919f19cd0de",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/3 - ren faire!.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 3,
@@ -1632,6 +1632,46 @@
    "platform": "instagram",
    "ig_media": "reel",
    "ig_reel_url": "https://media.zernio.com/media/1796218050256_33245f0a6515f6b2_heyymackyy_w1_5.mp4",
+   "ig_ai_label": false,
+   "music": null
+  },
+  {
+   "date": "2026-12-05",
+   "time_mt": "13:08",
+   "images": [
+    "thumbs/video_w1d6.jpg"
+   ],
+   "kind": "video",
+   "caption": "oh hey",
+   "zernio_post_id": "6b116f03ffa80b98d65982ea",
+   "status": "scheduled",
+   "video": "abmclip/week 1 11-30/6 - oh hey.mp4",
+   "week_folder": "week 1 11-30",
+   "week_day": 6,
+   "video_edit": "none (her file as uploaded: H.264 SDR 720x1280, motion from first frame, original audio)",
+   "media_url": "https://media.zernio.com/media/1796304497018_272c6169b05d6c89_heyymackyy_w1_6.mp4",
+   "note": "Weekly folder day 6: white crochet bikini selfie on a rooftop daybed; 5 s. Caption = file name.",
+   "platform": "twitter"
+  },
+  {
+   "date": "2026-12-05",
+   "time_mt": "13:08",
+   "images": [
+    "thumbs/video_w1d6.jpg"
+   ],
+   "kind": "video",
+   "caption": "oh hey",
+   "zernio_post_id": "6b116f03ffa80b98d65982ea",
+   "status": "scheduled",
+   "video": "abmclip/week 1 11-30/6 - oh hey.mp4",
+   "week_folder": "week 1 11-30",
+   "week_day": 6,
+   "video_edit": "none (her file as uploaded: H.264 SDR 720x1280, motion from first frame, original audio)",
+   "media_url": "https://media.zernio.com/media/1796304497018_272c6169b05d6c89_heyymackyy_w1_6.mp4",
+   "note": "Weekly folder day 6: white crochet bikini selfie on a rooftop daybed; 5 s. Caption = file name.",
+   "platform": "instagram",
+   "ig_media": "reel",
+   "ig_reel_url": "https://media.zernio.com/media/1796304497018_272c6169b05d6c89_heyymackyy_w1_6.mp4",
    "ig_ai_label": false,
    "music": null
   }
