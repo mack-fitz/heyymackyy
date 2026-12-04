@@ -45,7 +45,7 @@
      "file": "4 - omg so bouncy lol.mp4",
      "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHMw",
      "date": "2026-12-03",
-     "status": "scheduled",
+     "status": "published",
      "zernio": "6b0ecb70646e3f4e6475bbe4"
     },
     "5": {
@@ -66,7 +66,9 @@
      "file": "7 - be my jason?.mp4",
      "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHMQ",
      "date": "2026-12-06",
-     "status": "pending"
+     "status": "scheduled",
+     "zernio": "6b12c05c22e49809ae9b4087",
+     "time_mt": "11:42"
     }
    }
   }

@@ -45,6 +45,11 @@ different Zernio profile, different repo, different voice. Never cross-post or m
 - **Upload:** clips relay links mode (inbox/relay_links.tsv, `#branch scratch/heyymackyy-<mmdd>`, Dropbox download_link
   URLs) → presigned URL per file → clips inbox/zupload.tsv → wait for "zupload done" + 200 → publicUrl in the post →
   posts_get to verify → delete the scratch branch (push clips inbox/relay.txt `#delete scratch/heyymackyy-<mmdd>`).
+- **IG AI-label field:** Zernio's Instagram key is `isAiGenerated` (it ignores `madeWithAi` with a warning). Leave it out
+  or send `isAiGenerated: false`; never true.
+- **Not a conflict: "12 Days of Macky Christmas" STORIES Dec 13–24** (Mack approved Dec 4, run from the clips repo, RULES.md
+  section on it): one 6–9am story/day on 7 accounts incl. IG heyymackyyy (externalId xmas-day01..12). They are stories,
+  not feed posts: do NOT delete or edit them, and don't count them as "something else scheduled" against the weekly reel.
 
 ## Pace and timing (Mountain time) — Mack, Oct 29 (HISTORY where it conflicts with the section above)
 - ONE post a day, in the evening between 6:00pm and 8:00pm MT. Vary the minute. No morning posts.

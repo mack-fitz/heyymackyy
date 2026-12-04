@@ -1564,7 +1564,7 @@
    "kind": "video",
    "caption": "omg so bouncy lol",
    "zernio_post_id": "6b0ecb70646e3f4e6475bbe4",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/4 - omg so bouncy lol.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 4,
@@ -1582,7 +1582,7 @@
    "kind": "video",
    "caption": "omg so bouncy lol",
    "zernio_post_id": "6b0ecb70646e3f4e6475bbe4",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/4 - omg so bouncy lol.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 4,
@@ -1672,6 +1672,46 @@
    "platform": "instagram",
    "ig_media": "reel",
    "ig_reel_url": "https://media.zernio.com/media/1796304497018_272c6169b05d6c89_heyymackyy_w1_6.mp4",
+   "ig_ai_label": false,
+   "music": null
+  },
+  {
+   "date": "2026-12-06",
+   "time_mt": "11:42",
+   "images": [
+    "thumbs/video_w1d7.jpg"
+   ],
+   "kind": "video",
+   "caption": "be my jason?",
+   "zernio_post_id": "6b12c05c22e49809ae9b4087",
+   "status": "scheduled",
+   "video": "abmclip/week 1 11-30/7 - be my jason?.mp4",
+   "week_folder": "week 1 11-30",
+   "week_day": 7,
+   "video_edit": "none (her file as uploaded: H.264 SDR 1080x1920 24fps, motion from first frame, original audio; her own 'real life Lucia' text kept)",
+   "media_url": "https://media.zernio.com/media/1796390914509_f7cd54146ad0a098_heyymackyy_w1_7.mp4",
+   "note": "Weekly folder day 7: leopard bikini, sideways selfie walk with a drink by palm trees; 9 s. Caption = file name.",
+   "platform": "twitter"
+  },
+  {
+   "date": "2026-12-06",
+   "time_mt": "11:42",
+   "images": [
+    "thumbs/video_w1d7.jpg"
+   ],
+   "kind": "video",
+   "caption": "be my jason?",
+   "zernio_post_id": "6b12c05c22e49809ae9b4087",
+   "status": "scheduled",
+   "video": "abmclip/week 1 11-30/7 - be my jason?.mp4",
+   "week_folder": "week 1 11-30",
+   "week_day": 7,
+   "video_edit": "none (her file as uploaded: H.264 SDR 1080x1920 24fps, motion from first frame, original audio; her own 'real life Lucia' text kept)",
+   "media_url": "https://media.zernio.com/media/1796390914509_f7cd54146ad0a098_heyymackyy_w1_7.mp4",
+   "note": "Weekly folder day 7: leopard bikini, sideways selfie walk with a drink by palm trees; 9 s. Caption = file name.",
+   "platform": "instagram",
+   "ig_media": "reel",
+   "ig_reel_url": "https://media.zernio.com/media/1796390914509_f7cd54146ad0a098_heyymackyy_w1_7.mp4",
    "ig_ai_label": false,
    "music": null
   }
