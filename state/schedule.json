@@ -1604,14 +1604,15 @@
    "kind": "video",
    "caption": "should i try another one?",
    "zernio_post_id": "6b101d246a5ab0ecfc25eb08",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/5 - should i try another one?.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 5,
    "video_edit": "none (her file as uploaded: H.264 SDR 720x1280, motion from first frame, original audio)",
    "media_url": "https://media.zernio.com/media/1796218050256_33245f0a6515f6b2_heyymackyy_w1_5.mp4",
    "note": "Weekly folder day 5: red bikini, golf swing on a lake dock; 13 s. Caption = file name.",
-   "platform": "twitter"
+   "platform": "twitter",
+   "platform_url": "https://twitter.com/i/web/status/2128931550666293676"
   },
   {
    "date": "2026-12-04",
@@ -1622,7 +1623,7 @@
    "kind": "video",
    "caption": "should i try another one?",
    "zernio_post_id": "6b101d246a5ab0ecfc25eb08",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/5 - should i try another one?.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 5,
@@ -1633,7 +1634,15 @@
    "ig_media": "reel",
    "ig_reel_url": "https://media.zernio.com/media/1796218050256_33245f0a6515f6b2_heyymackyy_w1_5.mp4",
    "ig_ai_label": false,
-   "music": null
+   "music": null,
+   "platform_url": "https://www.instagram.com/reel/Dgib1vAOb6J/",
+   "stats_dec5": {
+    "views": 223,
+    "reach": 169,
+    "skip_rate": 29.3,
+    "avg_watch_ms": 8041,
+    "likes": 0
+   }
   },
   {
    "date": "2026-12-05",
