@@ -1653,14 +1653,15 @@
    "kind": "video",
    "caption": "oh hey",
    "zernio_post_id": "6b116f03ffa80b98d65982ea",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/6 - oh hey.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 6,
    "video_edit": "none (her file as uploaded: H.264 SDR 720x1280, motion from first frame, original audio)",
    "media_url": "https://media.zernio.com/media/1796304497018_272c6169b05d6c89_heyymackyy_w1_6.mp4",
    "note": "Weekly folder day 6: white crochet bikini selfie on a rooftop daybed; 5 s. Caption = file name.",
-   "platform": "twitter"
+   "platform": "twitter",
+   "platform_url": "https://twitter.com/i/web/status/2129307036827443449"
   },
   {
    "date": "2026-12-05",
@@ -1671,7 +1672,7 @@
    "kind": "video",
    "caption": "oh hey",
    "zernio_post_id": "6b116f03ffa80b98d65982ea",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/6 - oh hey.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 6,
@@ -1682,7 +1683,17 @@
    "ig_media": "reel",
    "ig_reel_url": "https://media.zernio.com/media/1796304497018_272c6169b05d6c89_heyymackyy_w1_6.mp4",
    "ig_ai_label": false,
-   "music": null
+   "music": null,
+   "platform_url": "https://www.instagram.com/reel/DglGmB3pde2/",
+   "stats_dec6": {
+    "views": 414,
+    "reach": 262,
+    "likes": 3,
+    "shares": 1,
+    "saves": 1,
+    "skip_rate": 52.6,
+    "avg_watch_ms": 3986
+   }
   },
   {
    "date": "2026-12-06",
