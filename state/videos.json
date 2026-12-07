@@ -59,18 +59,19 @@
      "file": "6 - oh hey.mp4",
      "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHKw",
      "date": "2026-12-05",
-     "status": "scheduled",
+     "status": "published",
      "zernio": "6b116f03ffa80b98d65982ea"
     },
     "7": {
      "file": "7 - be my jason?.mp4",
      "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHMQ",
      "date": "2026-12-06",
-     "status": "scheduled",
+     "status": "published",
      "zernio": "6b12c05c22e49809ae9b4087",
      "time_mt": "11:42"
     }
-   }
+   },
+   "complete": true
   }
  }
 }

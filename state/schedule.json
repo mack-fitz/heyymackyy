@@ -1693,6 +1693,15 @@
     "saves": 1,
     "skip_rate": 52.6,
     "avg_watch_ms": 3986
+   },
+   "stats_dec7": {
+    "views": 759,
+    "reach": 460,
+    "likes": 5,
+    "shares": 1,
+    "saves": 1,
+    "skip_rate": 44.8,
+    "avg_watch_ms": 7255
    }
   },
   {
@@ -1704,7 +1713,7 @@
    "kind": "video",
    "caption": "be my jason?",
    "zernio_post_id": "6b12c05c22e49809ae9b4087",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/7 - be my jason?.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 7,
@@ -1722,7 +1731,7 @@
    "kind": "video",
    "caption": "be my jason?",
    "zernio_post_id": "6b12c05c22e49809ae9b4087",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 1 11-30/7 - be my jason?.mp4",
    "week_folder": "week 1 11-30",
    "week_day": 7,
@@ -1733,7 +1742,17 @@
    "ig_media": "reel",
    "ig_reel_url": "https://media.zernio.com/media/1796390914509_f7cd54146ad0a098_heyymackyy_w1_7.mp4",
    "ig_ai_label": false,
-   "music": null
+   "music": null,
+   "platform_url": "https://www.instagram.com/reel/DgnhibuzJXv/",
+   "stats_dec7": {
+    "views": 342,
+    "reach": 281,
+    "likes": 1,
+    "comments": 1,
+    "saves": 1,
+    "skip_rate": 56.6,
+    "avg_watch_ms": 3753
+   }
   }
  ]
 }
