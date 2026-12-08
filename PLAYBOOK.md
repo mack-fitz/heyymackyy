@@ -41,12 +41,14 @@ different Zernio profile, different repo, different voice. Never cross-post or m
   on the same account. If today's window has passed when scheduling today's post, post it ASAP today.
 - **Video handling:** her file as the IG Reel (shareToFeed true) and the X video; vertical, highest quality, no added
   text; look at frames + AI check (obviously broken = don't post, tell Mack which file, don't swap). Trim only dead
-  time in the first ~1–2 s if there's no motion. X needs H.264 SDR (re-encode once if needed). No AI label on IG.
+  time in the first ~1–2 s if there's no motion. X needs H.264 SDR (re-encode once if needed). AI label ON (see "AI label" below).
 - **Upload:** clips relay links mode (inbox/relay_links.tsv, `#branch scratch/heyymackyy-<mmdd>`, Dropbox download_link
   URLs) → presigned URL per file → clips inbox/zupload.tsv → wait for "zupload done" + 200 → publicUrl in the post →
   posts_get to verify → delete the scratch branch (push clips inbox/relay.txt `#delete scratch/heyymackyy-<mmdd>`).
-- **IG AI-label field:** Zernio's Instagram key is `isAiGenerated` (it ignores `madeWithAi` with a warning). Leave it out
-  or send `isAiGenerated: false`; never true.
+- **AI label ON every post (Dec 7, 2026 — replaces the Nov 3 "no AI label" rule):** these are AI-generated (FoxyAI) videos of
+  Mack, so every post carries the platform's AI disclosure. Instagram entry: platformSpecificData `isAiGenerated: true`
+  (Zernio's IG key; it ignores `madeWithAi`). X entry: platformSpecificData `madeWithAi: true`. Facebook (if ever added):
+  `isAiGenerated: true`. Never strip AI metadata from these files. Set it on any scheduled post you create or touch.
 - **Not a conflict: "12 Days of Macky Christmas" STORIES Dec 13–24** (Mack approved Dec 4, run from the clips repo, RULES.md
   section on it): one 6–9am story/day on 7 accounts incl. IG heyymackyyy (externalId xmas-day01..12). They are stories,
   not feed posts: do NOT delete or edit them, and don't count them as "something else scheduled" against the weekly reel.
@@ -62,9 +64,7 @@ different Zernio profile, different repo, different voice. Never cross-post or m
   has more than 4, give X the best 4 via customMedia). Prefer one carousel per matching set over
   spreading a set across many posts. Every image in a carousel must pass the AI check; drop any that
   fail (and drop one that breaks set consistency, e.g. different earrings).
-- **No AI label on Instagram (Mack, Nov 3; replaces the earlier "AI label on every IG post" rule):**
-  never set madeWithAi / containsSyntheticMedia on heyymackyy Instagram posts (send them false or
-  leave them out), and clear them on any scheduled IG post you touch.
+- **AI label:** HISTORY — the Nov 3 "no AI label" rule is replaced by "AI label ON every post" above (Dec 7, 2026).
 - **Instagram = slideshow Reels, X = images (Mack, Nov 4; starts with the Nov 4 post).** Each daily
   post stays ONE Zernio post with both platforms: X uses the post's images (mediaItems, carousel up
   to 4); the Instagram entry gets `customMedia` = one video built from that post's images, which
