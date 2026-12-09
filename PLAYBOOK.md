@@ -35,10 +35,12 @@ different Zernio profile, different repo, different voice. Never cross-post or m
   Post day n's video on that weekday. Always use the NEWEST week folder; a new folder's day 1 is the Monday in its name.
   `/abmclip/stockpile` and the loose FoxyAI_* files are NOT the queue: never post them unless Mack says so. If a week has
   no folder by Sunday, tell her (don't fill from stockpile). Track each folder's days in state/videos.json `weeks`.
-- **Cadence:** ONE post a day, same video + same caption on X and Instagram, MIDDAY 11:00am–2:00pm MT (vary the minute;
-  replaces the 6–8pm evening slot). Keep the next 3 days scheduled. Anything else scheduled on a day that has a weekly
-  video gets deleted (weekly video wins); a weekly post outside 11am–2pm gets moved into it. Never the same video twice
-  on the same account. If today's window has passed when scheduling today's post, post it ASAP today.
+- **Cadence:** ONE post a day, same video + same caption on X and Instagram, MORNING ~7:00–8:00am MT (vary the minute).
+  **Mack approved Dec 8, 2026: IG @heyymackyyy's followers are mostly online 4–9am MT, so the slot moves from the Nov 29
+  11:00am–2:00pm midday window to ~7–8am MT; X @heyymackyy posts the same item at the same time.** Keep the next 3 days
+  scheduled. Anything else scheduled on a day that has a weekly video gets deleted (weekly video wins); a weekly post
+  outside 7–8am gets moved into it. Never the same video twice on the same account. If today's window has passed when
+  scheduling today's post, post it ASAP today. (Dec 8: nothing was scheduled — no week 2 folder yet — so nothing moved.)
 - **Video handling:** her file as the IG Reel (shareToFeed true) and the X video; vertical, highest quality, no added
   text; look at frames + AI check (obviously broken = don't post, tell Mack which file, don't swap). Trim only dead
   time in the first ~1–2 s if there's no motion. X needs H.264 SDR (re-encode once if needed). AI label ON (see "AI label" below).
@@ -52,6 +54,7 @@ different Zernio profile, different repo, different voice. Never cross-post or m
 - **Not a conflict: "12 Days of Macky Christmas" STORIES Dec 13–24** (Mack approved Dec 4, run from the clips repo, RULES.md
   section on it): one 6–9am story/day on 7 accounts incl. IG heyymackyyy (externalId xmas-day01..12). They are stories,
   not feed posts: do NOT delete or edit them, and don't count them as "something else scheduled" against the weekly reel.
+  With the reel now at ~7–8am, keep the reel at least ~10 minutes away from that day's story time.
 
 ## Pace and timing (Mountain time) — Mack, Oct 29 (HISTORY where it conflicts with the section above)
 - ONE post a day, in the evening between 6:00pm and 8:00pm MT. Vary the minute. No morning posts.
