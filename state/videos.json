@@ -75,7 +75,7 @@
   },
   "week 2 12-7": {
    "start": "2026-12-07",
-   "note": "Folder added Dec 9 UTC (Dec 8 evening MT) with files 3-7 only; days 1-2 empty. Prefix '<n>. ' stripped. Media untouched (H.264 720x1280) via zupload from scratch/heyymackyy-1208. AI label on (IG isAiGenerated, X madeWithAi). New ~7-8am MT slot.",
+   "note": "Folder added Dec 9 UTC (Dec 8 evening MT) with files 3-7 only; days 1-2 empty. Prefix '<n>. ' stripped. Media untouched (H.264 720x1280) via zupload from scratch/heyymackyy-1208. AI label on (IG isAiGenerated, X madeWithAi). New ~7-8am MT slot. Dec 10: X entries removed from d4-d7 (X account repurposed as @allthingsmacky_; IG only from now on). Frames of d4-d7 checked Dec 10: no AI artifacts, not explicit, motion from frame 1.",
    "days": {
     "3": {
      "file": "3. omg he was being so gross.mp4",
@@ -83,7 +83,8 @@
      "date": "2026-12-09",
      "time_mt": "07:18",
      "zernio": "6b18d2642fb96aeeff5164a7",
-     "status": "scheduled"
+     "status": "published",
+     "note": "Published Dec 9 07:20 MT on IG + X (before the X account was repurposed)."
     },
     "4": {
      "file": "4. kissy kissy.mp4",
@@ -91,7 +92,10 @@
      "date": "2026-12-10",
      "time_mt": "07:42",
      "zernio": "6b18d266388df9248ce29761",
-     "status": "scheduled"
+     "status": "scheduled",
+     "platforms": [
+      "instagram"
+     ]
     },
     "5": {
      "file": "5. bumpy!!! omg haha.mp4",
@@ -99,7 +103,10 @@
      "date": "2026-12-11",
      "time_mt": "07:26",
      "zernio": "6b18d2692fb96aeeff5164cd",
-     "status": "scheduled"
+     "status": "scheduled",
+     "platforms": [
+      "instagram"
+     ]
     },
     "6": {
      "file": "6. this girl told me i looked ugly today please make me feel better.mp4",
@@ -107,7 +114,10 @@
      "date": "2026-12-12",
      "time_mt": "07:51",
      "zernio": "6b18d26b15b31e406598e888",
-     "status": "scheduled"
+     "status": "scheduled",
+     "platforms": [
+      "instagram"
+     ]
     },
     "7": {
      "file": "7. this is my audition for baywatch lol.mp4",
@@ -115,7 +125,10 @@
      "date": "2026-12-13",
      "time_mt": "07:34",
      "zernio": "6b18d26e856a954c3304c389",
-     "status": "scheduled"
+     "status": "scheduled",
+     "platforms": [
+      "instagram"
+     ]
     }
    },
    "complete": false

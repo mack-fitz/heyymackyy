@@ -4,7 +4,10 @@ Scheduled runs read this whole file first. This account is separate from the gol
 different Zernio profile, different repo, different voice. Never cross-post or mention the golf accounts.
 
 ## Accounts (Zernio)
-- X @heyymackyy: account ID 6acc660deb5aada570f94a4e
+- **Instagram only — the X account is now @allthingsmacky_, never post there.** (Mack, Dec 10 2026: X account
+  6acc660deb5aada570f94a4e, formerly @heyymackyy, was repurposed for her allthingsmacky cluster. Never post, schedule or
+  add anything to it from this account's runs. If a heyymackyyy post has an X/twitter entry, remove the X entry and keep
+  the Instagram one. Every X/twitter mention below is HISTORY.)
 - Instagram @heyymackyyy: account ID 6ae3a47ccb3d8f16f0ac324e (connected Oct 29). Same Zernio profile
   6acc65bd97b2d869b209c7c9. Never use or mention @moremackygolfs, @mackygolfs, @mackthegolfer or mackyyaps.
 
@@ -35,7 +38,7 @@ different Zernio profile, different repo, different voice. Never cross-post or m
   Post day n's video on that weekday. Always use the NEWEST week folder; a new folder's day 1 is the Monday in its name.
   `/abmclip/stockpile` and the loose FoxyAI_* files are NOT the queue: never post them unless Mack says so. If a week has
   no folder by Sunday, tell her (don't fill from stockpile). Track each folder's days in state/videos.json `weeks`.
-- **Cadence:** ONE post a day, same video + same caption on X and Instagram, MORNING ~7:00–8:00am MT (vary the minute).
+- **Cadence:** ONE post a day on Instagram only (X retired Dec 10, see top), MORNING ~7:00–8:00am MT (vary the minute).
   **Mack approved Dec 8, 2026: IG @heyymackyyy's followers are mostly online 4–9am MT, so the slot moves from the Nov 29
   11:00am–2:00pm midday window to ~7–8am MT; X @heyymackyy posts the same item at the same time.** Keep the next 3 days
   scheduled. Anything else scheduled on a day that has a weekly video gets deleted (weekly video wins); a weekly post

@@ -1753,6 +1753,125 @@
     "skip_rate": 56.6,
     "avg_watch_ms": 3753
    }
+  },
+  {
+   "date": "2026-12-09",
+   "time_mt": "07:18",
+   "images": [],
+   "kind": "video",
+   "caption": "omg he was being so gross",
+   "zernio_post_id": "6b18d2642fb96aeeff5164a7",
+   "status": "published",
+   "video": "abmclip/week 2 12-7/3. omg he was being so gross.mp4",
+   "week_folder": "week 2 12-7",
+   "week_day": 3,
+   "video_edit": "none (her file as uploaded: H.264 720x1280, original audio)",
+   "media_url": null,
+   "note": "Weekly folder day 3; 11 s. Caption = file name.",
+   "platform": "twitter"
+  },
+  {
+   "date": "2026-12-09",
+   "time_mt": "07:18",
+   "images": [],
+   "kind": "video",
+   "caption": "omg he was being so gross",
+   "zernio_post_id": "6b18d2642fb96aeeff5164a7",
+   "status": "published",
+   "video": "abmclip/week 2 12-7/3. omg he was being so gross.mp4",
+   "week_folder": "week 2 12-7",
+   "week_day": 3,
+   "video_edit": "none (her file as uploaded: H.264 720x1280, original audio)",
+   "media_url": null,
+   "note": "Weekly folder day 3; 11 s. Caption = file name.",
+   "platform": "instagram",
+   "ig_media": "reel",
+   "ig_ai_label": true,
+   "music": null
+  },
+  {
+   "date": "2026-12-10",
+   "time_mt": "07:42",
+   "images": [
+    "thumbs/video_w2d4.jpg"
+   ],
+   "kind": "video",
+   "caption": "kissy kissy",
+   "zernio_post_id": "6b18d266388df9248ce29761",
+   "status": "scheduled",
+   "video": "abmclip/week 2 12-7/4. kissy kissy.mp4",
+   "week_folder": "week 2 12-7",
+   "week_day": 4,
+   "video_edit": "none (her file as uploaded: H.264 720x1280, original audio)",
+   "media_url": "https://media.zernio.com/media/1796788666062_2ab947346e74b676_heyymackyy_w2_4.mp4",
+   "note": "Weekly folder day 4: white crochet bikini, lying on a rooftop daybed, selfie + kiss face; 5 s. Caption = file name. IG only.",
+   "platform": "instagram",
+   "ig_media": "reel",
+   "ig_ai_label": true,
+   "music": null
+  },
+  {
+   "date": "2026-12-11",
+   "time_mt": "07:26",
+   "images": [
+    "thumbs/video_w2d5.jpg"
+   ],
+   "kind": "video",
+   "caption": "bumpy!!! omg haha",
+   "zernio_post_id": "6b18d2692fb96aeeff5164cd",
+   "status": "scheduled",
+   "video": "abmclip/week 2 12-7/5. bumpy!!! omg haha.mp4",
+   "week_folder": "week 2 12-7",
+   "week_day": 5,
+   "video_edit": "none (her file as uploaded: H.264 720x1280, original audio)",
+   "media_url": "https://media.zernio.com/media/1796788666731_b09664539a36e584_heyymackyy_w2_5.mp4",
+   "note": "Weekly folder day 5: black bikini on a safari-truck bench, glasses; 9.7 s. Caption = file name. IG only.",
+   "platform": "instagram",
+   "ig_media": "reel",
+   "ig_ai_label": true,
+   "music": null
+  },
+  {
+   "date": "2026-12-12",
+   "time_mt": "07:51",
+   "images": [
+    "thumbs/video_w2d6.jpg"
+   ],
+   "kind": "video",
+   "caption": "this girl told me i looked ugly today please make me feel better",
+   "zernio_post_id": "6b18d26b15b31e406598e888",
+   "status": "scheduled",
+   "video": "abmclip/week 2 12-7/6. this girl told me i looked ugly today please make me feel better.mp4",
+   "week_folder": "week 2 12-7",
+   "week_day": 6,
+   "video_edit": "none (her file as uploaded: H.264 720x1280, original audio)",
+   "media_url": "https://media.zernio.com/media/1796788667679_ac69cc7e8fc9a394_heyymackyy_w2_6.mp4",
+   "note": "Weekly folder day 6: pink bikini, backwards cap, palm-tree beach selfie; 9 s. Caption = file name. IG only.",
+   "platform": "instagram",
+   "ig_media": "reel",
+   "ig_ai_label": true,
+   "music": null
+  },
+  {
+   "date": "2026-12-13",
+   "time_mt": "07:34",
+   "images": [
+    "thumbs/video_w2d7.jpg"
+   ],
+   "kind": "video",
+   "caption": "this is my audition for baywatch lol",
+   "zernio_post_id": "6b18d26e856a954c3304c389",
+   "status": "scheduled",
+   "video": "abmclip/week 2 12-7/7. this is my audition for baywatch lol.mp4",
+   "week_folder": "week 2 12-7",
+   "week_day": 7,
+   "video_edit": "none (her file as uploaded: H.264 720x1280, original audio)",
+   "media_url": "https://media.zernio.com/media/1796788668236_4f585ec08c0cd586_heyymackyy_w2_7.mp4",
+   "note": "Weekly folder day 7: gold bikini walking on a beach; 12 s. Caption = file name. IG only.",
+   "platform": "instagram",
+   "ig_media": "reel",
+   "ig_ai_label": true,
+   "music": null
   }
  ]
 }
