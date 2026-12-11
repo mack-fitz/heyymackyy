@@ -1761,7 +1761,7 @@
    "kind": "video",
    "caption": "omg he was being so gross",
    "zernio_post_id": "6b18d2642fb96aeeff5164a7",
-   "status": "published",
+   "status": "cancelled (deleted from X Dec 11)",
    "video": "abmclip/week 2 12-7/3. omg he was being so gross.mp4",
    "week_folder": "week 2 12-7",
    "week_day": 3,
@@ -1798,7 +1798,7 @@
    "kind": "video",
    "caption": "kissy kissy",
    "zernio_post_id": "6b18d266388df9248ce29761",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 2 12-7/4. kissy kissy.mp4",
    "week_folder": "week 2 12-7",
    "week_day": 4,
@@ -1808,7 +1808,17 @@
    "platform": "instagram",
    "ig_media": "reel",
    "ig_ai_label": true,
-   "music": null
+   "music": null,
+   "platform_url": "https://www.instagram.com/reel/DgxZTFet0Zk/",
+   "stats_dec11": {
+    "views": 1446,
+    "reach": 828,
+    "likes": 9,
+    "comments": 1,
+    "saves": 2,
+    "skip_rate": 38.4,
+    "avg_watch_ms": 5170
+   }
   },
   {
    "date": "2026-12-11",

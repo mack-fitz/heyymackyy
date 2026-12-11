@@ -84,7 +84,7 @@
      "time_mt": "07:18",
      "zernio": "6b18d2642fb96aeeff5164a7",
      "status": "published",
-     "note": "Published Dec 9 07:20 MT on IG + X (before the X account was repurposed)."
+     "note": "Published Dec 9 07:20 MT on IG + X (before the X account was repurposed). X copy deleted from X Dec 11 (entry cancelled); IG reel stays."
     },
     "4": {
      "file": "4. kissy kissy.mp4",
@@ -92,10 +92,19 @@
      "date": "2026-12-10",
      "time_mt": "07:42",
      "zernio": "6b18d266388df9248ce29761",
-     "status": "scheduled",
+     "status": "published",
      "platforms": [
       "instagram"
-     ]
+     ],
+     "stats_dec11": {
+      "views": 1446,
+      "reach": 828,
+      "likes": 9,
+      "comments": 1,
+      "saves": 2,
+      "skip_rate": 38.4,
+      "avg_watch_ms": 5170
+     }
     },
     "5": {
      "file": "5. bumpy!!! omg haha.mp4",
