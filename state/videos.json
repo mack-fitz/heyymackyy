@@ -112,10 +112,19 @@
      "date": "2026-12-11",
      "time_mt": "07:26",
      "zernio": "6b18d2692fb96aeeff5164cd",
-     "status": "scheduled",
+     "status": "published",
      "platforms": [
       "instagram"
-     ]
+     ],
+     "stats_dec12": {
+      "views": 200,
+      "reach": 146,
+      "likes": 2,
+      "comments": 0,
+      "saves": 0,
+      "skip_rate": 38.4,
+      "avg_watch_ms": 7056
+     }
     },
     "6": {
      "file": "6. this girl told me i looked ugly today please make me feel better.mp4",

@@ -1829,7 +1829,7 @@
    "kind": "video",
    "caption": "bumpy!!! omg haha",
    "zernio_post_id": "6b18d2692fb96aeeff5164cd",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 2 12-7/5. bumpy!!! omg haha.mp4",
    "week_folder": "week 2 12-7",
    "week_day": 5,
@@ -1839,7 +1839,17 @@
    "platform": "instagram",
    "ig_media": "reel",
    "ig_ai_label": true,
-   "music": null
+   "music": null,
+   "platform_url": "https://www.instagram.com/reel/Dgz8Ny8A5Kk/",
+   "stats_dec12": {
+    "views": 200,
+    "reach": 146,
+    "likes": 2,
+    "comments": 0,
+    "saves": 0,
+    "skip_rate": 38.4,
+    "avg_watch_ms": 7056
+   }
   },
   {
    "date": "2026-12-12",
