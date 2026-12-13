@@ -1860,7 +1860,7 @@
    "kind": "video",
    "caption": "this girl told me i looked ugly today please make me feel better",
    "zernio_post_id": "6b18d26b15b31e406598e888",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 2 12-7/6. this girl told me i looked ugly today please make me feel better.mp4",
    "week_folder": "week 2 12-7",
    "week_day": 6,
@@ -1870,7 +1870,17 @@
    "platform": "instagram",
    "ig_media": "reel",
    "ig_ai_label": true,
-   "music": null
+   "music": null,
+   "platform_url": "https://www.instagram.com/reel/Dg2j4RNzERX/",
+   "stats_dec13": {
+    "views": 557,
+    "reach": 395,
+    "likes": 4,
+    "comments": 1,
+    "saves": 0,
+    "skip_rate": 51.3,
+    "avg_watch_ms": 5046
+   }
   },
   {
    "date": "2026-12-13",
