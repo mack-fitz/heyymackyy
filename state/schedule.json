@@ -1891,7 +1891,7 @@
    "kind": "video",
    "caption": "this is my audition for baywatch lol",
    "zernio_post_id": "6b18d26e856a954c3304c389",
-   "status": "scheduled",
+   "status": "published",
    "video": "abmclip/week 2 12-7/7. this is my audition for baywatch lol.mp4",
    "week_folder": "week 2 12-7",
    "week_day": 7,
@@ -1901,7 +1901,17 @@
    "platform": "instagram",
    "ig_media": "reel",
    "ig_ai_label": true,
-   "music": null
+   "music": null,
+   "platform_url": "https://www.instagram.com/reel/Dg5Gyu7hSOY/",
+   "stats_dec14": {
+    "views": 158,
+    "reach": 127,
+    "likes": 7,
+    "comments": 0,
+    "saves": 0,
+    "skip_rate": 42.9,
+    "avg_watch_ms": 6896
+   }
   }
  ]
 }

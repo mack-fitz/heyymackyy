@@ -75,7 +75,7 @@
   },
   "week 2 12-7": {
    "start": "2026-12-07",
-   "note": "Folder added Dec 9 UTC (Dec 8 evening MT) with files 3-7 only; days 1-2 empty. Prefix '<n>. ' stripped. Media untouched (H.264 720x1280) via zupload from scratch/heyymackyy-1208. AI label on (IG isAiGenerated, X madeWithAi). New ~7-8am MT slot. Dec 10: X entries removed from d4-d7 (X account repurposed as @allthingsmacky_; IG only from now on). Frames of d4-d7 checked Dec 10: no AI artifacts, not explicit, motion from frame 1.",
+   "note": "Folder added Dec 9 UTC (Dec 8 evening MT) with files 3-7 only; days 1-2 empty. Prefix '<n>. ' stripped. Media untouched (H.264 720x1280) via zupload from scratch/heyymackyy-1208. AI label on (IG isAiGenerated, X madeWithAi). New ~7-8am MT slot. Dec 10: X entries removed from d4-d7 (X account repurposed as @allthingsmacky_; IG only from now on). Frames of d4-d7 checked Dec 10: no AI artifacts, not explicit, motion from frame 1. Dec 14: d7 published; week 2 used up. No week 3 folder in /abmclip as of Mon Dec 14 06:30 MT, so nothing scheduled (no stockpile fill).",
    "days": {
     "3": {
      "file": "3. omg he was being so gross.mp4",
@@ -143,13 +143,19 @@
      "date": "2026-12-13",
      "time_mt": "07:34",
      "zernio": "6b18d26e856a954c3304c389",
-     "status": "scheduled",
+     "status": "published",
      "platforms": [
       "instagram"
-     ]
+     ],
+     "stats_dec14": {
+      "views": 158,
+      "reach": 127,
+      "likes": 7,
+      "skip_rate": 42.9
+     }
     }
    },
-   "complete": false
+   "complete": true
   }
  }
 }
