@@ -132,10 +132,18 @@
      "date": "2026-12-12",
      "time_mt": "07:51",
      "zernio": "6b18d26b15b31e406598e888",
-     "status": "scheduled",
+     "status": "published",
      "platforms": [
       "instagram"
-     ]
+     ],
+     "stats_dec15": {
+      "views": 692,
+      "reach": 525,
+      "likes": 4,
+      "comments": 1,
+      "skip_rate": 53.0,
+      "avg_watch_ms": 4926
+     }
     },
     "7": {
      "file": "7. this is my audition for baywatch lol.mp4",
@@ -152,6 +160,13 @@
       "reach": 127,
       "likes": 7,
       "skip_rate": 42.9
+     },
+     "stats_dec15": {
+      "views": 180,
+      "reach": 147,
+      "likes": 7,
+      "skip_rate": 43.4,
+      "avg_watch_ms": 6474
      }
     }
    },
