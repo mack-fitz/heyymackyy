@@ -1,5 +1,5 @@
 {
- "note": "Scheduled and published posts. Times Mountain.",
+ "note": "Scheduled and published posts. Times Mountain. | Dec 17 run: still no week 3 folder (/abmclip/week 3 12-14); nothing scheduled, stockpile untouched.",
  "posts": [
   {
    "date": "2026-10-11",
@@ -1827,6 +1827,15 @@
     "saves": 2,
     "skip_rate": 41.1,
     "avg_watch_ms": 5102
+   },
+   "stats_dec17": {
+    "views": 3278,
+    "reach": 1994,
+    "likes": 13,
+    "comments": 1,
+    "saves": 2,
+    "skip_rate": 41.3,
+    "avg_watch_ms": 5101
    }
   },
   {
@@ -1867,6 +1876,15 @@
     "saves": 0,
     "skip_rate": 47.7,
     "avg_watch_ms": 5830
+   },
+   "stats_dec17": {
+    "views": 312,
+    "reach": 248,
+    "likes": 3,
+    "comments": 0,
+    "saves": 0,
+    "skip_rate": 48.4,
+    "avg_watch_ms": 5825
    }
   },
   {
@@ -1915,6 +1933,15 @@
     "comments": 1,
     "saves": 0,
     "skip_rate": 53.3,
+    "avg_watch_ms": 4862
+   },
+   "stats_dec17": {
+    "views": 721,
+    "reach": 553,
+    "likes": 4,
+    "comments": 1,
+    "saves": 0,
+    "skip_rate": 53.4,
     "avg_watch_ms": 4862
    }
   },
@@ -1965,6 +1992,15 @@
     "saves": 0,
     "skip_rate": 42.3,
     "avg_watch_ms": 6267
+   },
+   "stats_dec17": {
+    "views": 212,
+    "reach": 176,
+    "likes": 7,
+    "comments": 0,
+    "saves": 0,
+    "skip_rate": 42.0,
+    "avg_watch_ms": 6264
    }
   }
  ]
