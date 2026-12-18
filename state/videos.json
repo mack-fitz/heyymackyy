@@ -84,7 +84,15 @@
      "time_mt": "07:18",
      "zernio": "6b18d2642fb96aeeff5164a7",
      "status": "published",
-     "note": "Published Dec 9 07:20 MT on IG + X (before the X account was repurposed). X copy deleted from X Dec 11 (entry cancelled); IG reel stays."
+     "note": "Published Dec 9 07:20 MT on IG + X (before the X account was repurposed). X copy deleted from X Dec 11 (entry cancelled); IG reel stays.",
+     "stats_latest": {
+      "views": 544,
+      "reach": 439,
+      "likes": 4,
+      "saves": 1,
+      "skip_rate": 49.5,
+      "asof": "2026-12-18"
+     }
     },
     "4": {
      "file": "4. kissy kissy.mp4",
@@ -104,6 +112,16 @@
       "saves": 2,
       "skip_rate": 38.4,
       "avg_watch_ms": 5170
+     },
+     "stats_latest": {
+      "views": 3291,
+      "reach": 2005,
+      "likes": 13,
+      "comments": 1,
+      "saves": 2,
+      "skip_rate": 41.3,
+      "avg_watch_ms": 5089,
+      "asof": "2026-12-18"
      }
     },
     "5": {
@@ -124,6 +142,16 @@
       "saves": 0,
       "skip_rate": 38.4,
       "avg_watch_ms": 7056
+     },
+     "stats_latest": {
+      "views": 322,
+      "reach": 255,
+      "likes": 3,
+      "comments": 0,
+      "saves": 0,
+      "skip_rate": 47.6,
+      "avg_watch_ms": 5811,
+      "asof": "2026-12-18"
      }
     },
     "6": {
@@ -143,6 +171,16 @@
       "comments": 1,
       "skip_rate": 53.0,
       "avg_watch_ms": 4926
+     },
+     "stats_latest": {
+      "views": 731,
+      "reach": 560,
+      "likes": 4,
+      "comments": 1,
+      "saves": 0,
+      "skip_rate": 53.0,
+      "avg_watch_ms": 4855,
+      "asof": "2026-12-18"
      }
     },
     "7": {
@@ -167,6 +205,16 @@
       "likes": 7,
       "skip_rate": 43.4,
       "avg_watch_ms": 6474
+     },
+     "stats_latest": {
+      "views": 223,
+      "reach": 182,
+      "likes": 7,
+      "comments": 0,
+      "saves": 0,
+      "skip_rate": 40.9,
+      "avg_watch_ms": 6371,
+      "asof": "2026-12-18"
      }
     }
    },
