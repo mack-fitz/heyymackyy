@@ -86,12 +86,14 @@
      "status": "published",
      "note": "Published Dec 9 07:20 MT on IG + X (before the X account was repurposed). X copy deleted from X Dec 11 (entry cancelled); IG reel stays.",
      "stats_latest": {
-      "views": 544,
-      "reach": 439,
+      "views": 555,
+      "reach": 448,
       "likes": 4,
+      "comments": 0,
       "saves": 1,
-      "skip_rate": 49.5,
-      "asof": "2026-12-18"
+      "skip_rate": 49.9,
+      "avg_watch_ms": 4887,
+      "asof": "2026-12-19"
      }
     },
     "4": {
@@ -114,14 +116,14 @@
       "avg_watch_ms": 5170
      },
      "stats_latest": {
-      "views": 3291,
-      "reach": 2005,
+      "views": 3300,
+      "reach": 2012,
       "likes": 13,
       "comments": 1,
       "saves": 2,
       "skip_rate": 41.3,
-      "avg_watch_ms": 5089,
-      "asof": "2026-12-18"
+      "avg_watch_ms": 5083,
+      "asof": "2026-12-19"
      }
     },
     "5": {
@@ -151,7 +153,7 @@
       "saves": 0,
       "skip_rate": 47.6,
       "avg_watch_ms": 5811,
-      "asof": "2026-12-18"
+      "asof": "2026-12-19"
      }
     },
     "6": {
@@ -173,14 +175,14 @@
       "avg_watch_ms": 4926
      },
      "stats_latest": {
-      "views": 731,
-      "reach": 560,
+      "views": 736,
+      "reach": 567,
       "likes": 4,
       "comments": 1,
       "saves": 0,
-      "skip_rate": 53.0,
-      "avg_watch_ms": 4855,
-      "asof": "2026-12-18"
+      "skip_rate": 53.2,
+      "avg_watch_ms": 4845,
+      "asof": "2026-12-19"
      }
     },
     "7": {
@@ -207,14 +209,14 @@
       "avg_watch_ms": 6474
      },
      "stats_latest": {
-      "views": 223,
-      "reach": 182,
+      "views": 229,
+      "reach": 188,
       "likes": 7,
       "comments": 0,
       "saves": 0,
-      "skip_rate": 40.9,
-      "avg_watch_ms": 6371,
-      "asof": "2026-12-18"
+      "skip_rate": 41.4,
+      "avg_watch_ms": 6381,
+      "asof": "2026-12-19"
      }
     }
    },
