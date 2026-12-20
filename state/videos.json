@@ -75,7 +75,7 @@
   },
   "week 2 12-7": {
    "start": "2026-12-07",
-   "note": "Folder added Dec 9 UTC (Dec 8 evening MT) with files 3-7 only; days 1-2 empty. Prefix '<n>. ' stripped. Media untouched (H.264 720x1280) via zupload from scratch/heyymackyy-1208. AI label on (IG isAiGenerated, X madeWithAi). New ~7-8am MT slot. Dec 10: X entries removed from d4-d7 (X account repurposed as @allthingsmacky_; IG only from now on). Frames of d4-d7 checked Dec 10: no AI artifacts, not explicit, motion from frame 1. Dec 14: d7 published; week 2 used up. No week 3 folder in /abmclip as of Mon Dec 14 06:30 MT, so nothing scheduled (no stockpile fill).",
+   "note": "Folder added Dec 9 UTC (Dec 8 evening MT) with files 3-7 only; days 1-2 empty. Prefix '<n>. ' stripped. Media untouched (H.264 720x1280) via zupload from scratch/heyymackyy-1208. AI label on (IG isAiGenerated, X madeWithAi). New ~7-8am MT slot. Dec 10: X entries removed from d4-d7 (X account repurposed as @allthingsmacky_; IG only from now on). Frames of d4-d7 checked Dec 10: no AI artifacts, not explicit, motion from frame 1. Dec 14: d7 published; week 2 used up. No week 3 folder in /abmclip as of Mon Dec 14 06:30 MT, so nothing scheduled (no stockpile fill). Dec 20 (Sun) 06:30 MT: still no week 3 or week 4 folder in /abmclip; nothing scheduled; Mack told (Sunday rule).",
    "days": {
     "3": {
      "file": "3. omg he was being so gross.mp4",
@@ -86,14 +86,14 @@
      "status": "published",
      "note": "Published Dec 9 07:20 MT on IG + X (before the X account was repurposed). X copy deleted from X Dec 11 (entry cancelled); IG reel stays.",
      "stats_latest": {
-      "views": 555,
+      "views": 560,
       "reach": 448,
       "likes": 4,
       "comments": 0,
       "saves": 1,
-      "skip_rate": 49.9,
+      "skip_rate": 50.1,
       "avg_watch_ms": 4887,
-      "asof": "2026-12-19"
+      "asof": "2026-12-20"
      }
     },
     "4": {
@@ -116,14 +116,14 @@
       "avg_watch_ms": 5170
      },
      "stats_latest": {
-      "views": 3300,
+      "views": 3301,
       "reach": 2012,
       "likes": 13,
       "comments": 1,
       "saves": 2,
       "skip_rate": 41.3,
       "avg_watch_ms": 5083,
-      "asof": "2026-12-19"
+      "asof": "2026-12-20"
      }
     },
     "5": {
@@ -146,14 +146,14 @@
       "avg_watch_ms": 7056
      },
      "stats_latest": {
-      "views": 322,
+      "views": 328,
       "reach": 255,
       "likes": 3,
       "comments": 0,
       "saves": 0,
-      "skip_rate": 47.6,
+      "skip_rate": 47.5,
       "avg_watch_ms": 5811,
-      "asof": "2026-12-19"
+      "asof": "2026-12-20"
      }
     },
     "6": {
@@ -175,14 +175,14 @@
       "avg_watch_ms": 4926
      },
      "stats_latest": {
-      "views": 736,
+      "views": 739,
       "reach": 567,
       "likes": 4,
       "comments": 1,
       "saves": 0,
-      "skip_rate": 53.2,
+      "skip_rate": 53.5,
       "avg_watch_ms": 4845,
-      "asof": "2026-12-19"
+      "asof": "2026-12-20"
      }
     },
     "7": {
@@ -209,14 +209,14 @@
       "avg_watch_ms": 6474
      },
      "stats_latest": {
-      "views": 229,
+      "views": 231,
       "reach": 188,
       "likes": 7,
       "comments": 0,
       "saves": 0,
-      "skip_rate": 41.4,
+      "skip_rate": 41.5,
       "avg_watch_ms": 6381,
-      "asof": "2026-12-19"
+      "asof": "2026-12-20"
      }
     }
    },
