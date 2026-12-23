@@ -1,226 +1,226 @@
 {
- "note": "Weekly folders (Mack, Nov 29): /abmclip/week N <m-d>, files '<n> - <caption>.mp4', n=1 Mon..7 Sun. 'weeks' tracks each folder's days; 'used' = older FoxyAI videos.",
- "fetch_commit": "158459b405e27205a122485f0be4d16263ec7e4f",
- "queue": [],
- "used": {
-  "FoxyAI_Video_18e458eb-accf-4a05-971b-9953a4235a08.mp4": "2026-11-15",
-  "FoxyAI_Video_a1b2dc8f-4dc3-42ae-9d02-8e0890e946ee.mp4": "2026-11-16",
-  "FoxyAI_Video_38343f3f-9627-449e-b4ee-c1c49064c75f.mp4": "2026-11-17",
-  "FoxyAI_Video_10d01993-ed1a-431b-9a58-bc0cfa954127.mp4": "2026-11-08",
-  "FoxyAI_Video_4e81fbfc-ad85-45ca-8dbd-1b2748b97ec0.mp4": "2026-11-18",
-  "FoxyAI_Video_97bd6933-2487-4fa5-aa4d-fe40af21a236.mp4": "2026-11-19",
-  "FoxyAI_Video_f3d09e11-961b-4a7a-b091-a9fd047da565.mp4": "2026-11-20",
-  "FoxyAI_Video_cc35c344-2a92-4419-95fc-a745ccd69edf.mp4": "2026-11-21",
-  "FoxyAI_Video_3a8d5186-69f5-480e-be51-0946eeb2e5a9.mp4": "2026-11-22",
-  "FoxyAI_Video_f78096c0-5197-45a2-8323-8089cee0392d.mp4": "2026-11-23",
-  "FoxyAI_Video_b4cf1d8d-e604-4fd1-9314-e00514c92577.mp4": "2026-11-24",
-  "FoxyAI_Video_165ef85c-5fcd-40d3-b20a-95646f464c73.mp4": "2026-11-25"
- },
- "weeks": {
-  "week 1 11-30": {
-   "start": "2026-11-30",
-   "days": {
-    "1": {
-     "file": "1 - been workin.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHJA",
-     "date": "2026-11-30",
-     "zernio": "6b0d7a35ea2f07282e0863c9",
-     "status": "published"
-    },
-    "2": {
-     "file": "2 - swish swish bish.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHJQ",
-     "date": "2026-12-01",
-     "zernio": "6b0d7a3ea966152efa79a806",
-     "status": "published"
-    },
-    "3": {
-     "file": "3 - ren faire!.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHIw",
-     "date": "2026-12-02",
-     "zernio": "6b0d7a40ac21f919f19cd0de",
-     "status": "published"
-    },
-    "4": {
-     "file": "4 - omg so bouncy lol.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHMw",
-     "date": "2026-12-03",
-     "status": "published",
-     "zernio": "6b0ecb70646e3f4e6475bbe4"
-    },
-    "5": {
-     "file": "5 - should i try another one?.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHJw",
-     "date": "2026-12-04",
-     "status": "published",
-     "zernio": "6b101d246a5ab0ecfc25eb08"
-    },
-    "6": {
-     "file": "6 - oh hey.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHKw",
-     "date": "2026-12-05",
-     "status": "published",
-     "zernio": "6b116f03ffa80b98d65982ea"
-    },
-    "7": {
-     "file": "7 - be my jason?.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHMQ",
-     "date": "2026-12-06",
-     "status": "published",
-     "zernio": "6b12c05c22e49809ae9b4087",
-     "time_mt": "11:42"
-    }
-   },
-   "complete": true
+  "note": "Weekly folders (Mack, Nov 29): /abmclip/week N <m-d>, files '<n> - <caption>.mp4', n=1 Mon..7 Sun. 'weeks' tracks each folder's days; 'used' = older FoxyAI videos.",
+  "fetch_commit": "158459b405e27205a122485f0be4d16263ec7e4f",
+  "queue": [],
+  "used": {
+    "FoxyAI_Video_18e458eb-accf-4a05-971b-9953a4235a08.mp4": "2026-11-15",
+    "FoxyAI_Video_a1b2dc8f-4dc3-42ae-9d02-8e0890e946ee.mp4": "2026-11-16",
+    "FoxyAI_Video_38343f3f-9627-449e-b4ee-c1c49064c75f.mp4": "2026-11-17",
+    "FoxyAI_Video_10d01993-ed1a-431b-9a58-bc0cfa954127.mp4": "2026-11-08",
+    "FoxyAI_Video_4e81fbfc-ad85-45ca-8dbd-1b2748b97ec0.mp4": "2026-11-18",
+    "FoxyAI_Video_97bd6933-2487-4fa5-aa4d-fe40af21a236.mp4": "2026-11-19",
+    "FoxyAI_Video_f3d09e11-961b-4a7a-b091-a9fd047da565.mp4": "2026-11-20",
+    "FoxyAI_Video_cc35c344-2a92-4419-95fc-a745ccd69edf.mp4": "2026-11-21",
+    "FoxyAI_Video_3a8d5186-69f5-480e-be51-0946eeb2e5a9.mp4": "2026-11-22",
+    "FoxyAI_Video_f78096c0-5197-45a2-8323-8089cee0392d.mp4": "2026-11-23",
+    "FoxyAI_Video_b4cf1d8d-e604-4fd1-9314-e00514c92577.mp4": "2026-11-24",
+    "FoxyAI_Video_165ef85c-5fcd-40d3-b20a-95646f464c73.mp4": "2026-11-25"
   },
-  "week 2 12-7": {
-   "start": "2026-12-07",
-   "note": "Folder added Dec 9 UTC (Dec 8 evening MT) with files 3-7 only; days 1-2 empty. Prefix '<n>. ' stripped. Media untouched (H.264 720x1280) via zupload from scratch/heyymackyy-1208. AI label on (IG isAiGenerated, X madeWithAi). New ~7-8am MT slot. Dec 10: X entries removed from d4-d7 (X account repurposed as @allthingsmacky_; IG only from now on). Frames of d4-d7 checked Dec 10: no AI artifacts, not explicit, motion from frame 1. Dec 14: d7 published; week 2 used up. No week 3 folder in /abmclip as of Mon Dec 14 06:30 MT, so nothing scheduled (no stockpile fill). Dec 20 (Sun) 06:30 MT: still no week 3 or week 4 folder in /abmclip; nothing scheduled; Mack told (Sunday rule).",
-   "days": {
-    "3": {
-     "file": "3. omg he was being so gross.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHIg",
-     "date": "2026-12-09",
-     "time_mt": "07:18",
-     "zernio": "6b18d2642fb96aeeff5164a7",
-     "status": "published",
-     "note": "Published Dec 9 07:20 MT on IG + X (before the X account was repurposed). X copy deleted from X Dec 11 (entry cancelled); IG reel stays.",
-     "stats_latest": {
-      "views": 560,
-      "reach": 448,
-      "likes": 4,
-      "comments": 0,
-      "saves": 1,
-      "skip_rate": 50.1,
-      "avg_watch_ms": 4887,
-      "asof": "2026-12-20"
-     }
+  "weeks": {
+    "week 1 11-30": {
+      "start": "2026-11-30",
+      "days": {
+        "1": {
+          "file": "1 - been workin.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHJA",
+          "date": "2026-11-30",
+          "zernio": "6b0d7a35ea2f07282e0863c9",
+          "status": "published"
+        },
+        "2": {
+          "file": "2 - swish swish bish.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHJQ",
+          "date": "2026-12-01",
+          "zernio": "6b0d7a3ea966152efa79a806",
+          "status": "published"
+        },
+        "3": {
+          "file": "3 - ren faire!.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHIw",
+          "date": "2026-12-02",
+          "zernio": "6b0d7a40ac21f919f19cd0de",
+          "status": "published"
+        },
+        "4": {
+          "file": "4 - omg so bouncy lol.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHMw",
+          "date": "2026-12-03",
+          "status": "published",
+          "zernio": "6b0ecb70646e3f4e6475bbe4"
+        },
+        "5": {
+          "file": "5 - should i try another one?.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHJw",
+          "date": "2026-12-04",
+          "status": "published",
+          "zernio": "6b101d246a5ab0ecfc25eb08"
+        },
+        "6": {
+          "file": "6 - oh hey.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHKw",
+          "date": "2026-12-05",
+          "status": "published",
+          "zernio": "6b116f03ffa80b98d65982ea"
+        },
+        "7": {
+          "file": "7 - be my jason?.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHMQ",
+          "date": "2026-12-06",
+          "status": "published",
+          "zernio": "6b12c05c22e49809ae9b4087",
+          "time_mt": "11:42"
+        }
+      },
+      "complete": true
     },
-    "4": {
-     "file": "4. kissy kissy.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHKQ",
-     "date": "2026-12-10",
-     "time_mt": "07:42",
-     "zernio": "6b18d266388df9248ce29761",
-     "status": "published",
-     "platforms": [
-      "instagram"
-     ],
-     "stats_dec11": {
-      "views": 1446,
-      "reach": 828,
-      "likes": 9,
-      "comments": 1,
-      "saves": 2,
-      "skip_rate": 38.4,
-      "avg_watch_ms": 5170
-     },
-     "stats_latest": {
-      "views": 3301,
-      "reach": 2012,
-      "likes": 13,
-      "comments": 1,
-      "saves": 2,
-      "skip_rate": 41.3,
-      "avg_watch_ms": 5083,
-      "asof": "2026-12-20"
-     }
-    },
-    "5": {
-     "file": "5. bumpy!!! omg haha.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHNQ",
-     "date": "2026-12-11",
-     "time_mt": "07:26",
-     "zernio": "6b18d2692fb96aeeff5164cd",
-     "status": "published",
-     "platforms": [
-      "instagram"
-     ],
-     "stats_dec12": {
-      "views": 200,
-      "reach": 146,
-      "likes": 2,
-      "comments": 0,
-      "saves": 0,
-      "skip_rate": 38.4,
-      "avg_watch_ms": 7056
-     },
-     "stats_latest": {
-      "views": 328,
-      "reach": 255,
-      "likes": 3,
-      "comments": 0,
-      "saves": 0,
-      "skip_rate": 47.5,
-      "avg_watch_ms": 5811,
-      "asof": "2026-12-20"
-     }
-    },
-    "6": {
-     "file": "6. this girl told me i looked ugly today please make me feel better.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHLw",
-     "date": "2026-12-12",
-     "time_mt": "07:51",
-     "zernio": "6b18d26b15b31e406598e888",
-     "status": "published",
-     "platforms": [
-      "instagram"
-     ],
-     "stats_dec15": {
-      "views": 692,
-      "reach": 525,
-      "likes": 4,
-      "comments": 1,
-      "skip_rate": 53.0,
-      "avg_watch_ms": 4926
-     },
-     "stats_latest": {
-      "views": 739,
-      "reach": 567,
-      "likes": 4,
-      "comments": 1,
-      "saves": 0,
-      "skip_rate": 53.5,
-      "avg_watch_ms": 4845,
-      "asof": "2026-12-20"
-     }
-    },
-    "7": {
-     "file": "7. this is my audition for baywatch lol.mp4",
-     "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHNg",
-     "date": "2026-12-13",
-     "time_mt": "07:34",
-     "zernio": "6b18d26e856a954c3304c389",
-     "status": "published",
-     "platforms": [
-      "instagram"
-     ],
-     "stats_dec14": {
-      "views": 158,
-      "reach": 127,
-      "likes": 7,
-      "skip_rate": 42.9
-     },
-     "stats_dec15": {
-      "views": 180,
-      "reach": 147,
-      "likes": 7,
-      "skip_rate": 43.4,
-      "avg_watch_ms": 6474
-     },
-     "stats_latest": {
-      "views": 231,
-      "reach": 188,
-      "likes": 7,
-      "comments": 0,
-      "saves": 0,
-      "skip_rate": 41.5,
-      "avg_watch_ms": 6381,
-      "asof": "2026-12-20"
-     }
+    "week 2 12-7": {
+      "start": "2026-12-07",
+      "note": "Folder added Dec 9 UTC (Dec 8 evening MT) with files 3-7 only; days 1-2 empty. Prefix '<n>. ' stripped. Media untouched (H.264 720x1280) via zupload from scratch/heyymackyy-1208. AI label on (IG isAiGenerated, X madeWithAi). New ~7-8am MT slot. Dec 10: X entries removed from d4-d7 (X account repurposed as @allthingsmacky_; IG only from now on). Frames of d4-d7 checked Dec 10: no AI artifacts, not explicit, motion from frame 1. Dec 14: d7 published; week 2 used up. No week 3 folder in /abmclip as of Mon Dec 14 06:30 MT, so nothing scheduled (no stockpile fill). Dec 20 (Sun) 06:30 MT: still no week 3 or week 4 folder in /abmclip; nothing scheduled; Mack told (Sunday rule). Dec 23 (Wed) 06:30 MT: still no week 3/4 folder; nothing scheduled; no reel since Dec 13.",
+      "days": {
+        "3": {
+          "file": "3. omg he was being so gross.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHIg",
+          "date": "2026-12-09",
+          "time_mt": "07:18",
+          "zernio": "6b18d2642fb96aeeff5164a7",
+          "status": "published",
+          "note": "Published Dec 9 07:20 MT on IG + X (before the X account was repurposed). X copy deleted from X Dec 11 (entry cancelled); IG reel stays.",
+          "stats_latest": {
+            "views": 560,
+            "reach": 448,
+            "likes": 4,
+            "comments": 0,
+            "saves": 1,
+            "skip_rate": 50.1,
+            "avg_watch_ms": 4887,
+            "asof": "2026-12-20"
+          }
+        },
+        "4": {
+          "file": "4. kissy kissy.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHKQ",
+          "date": "2026-12-10",
+          "time_mt": "07:42",
+          "zernio": "6b18d266388df9248ce29761",
+          "status": "published",
+          "platforms": [
+            "instagram"
+          ],
+          "stats_dec11": {
+            "views": 1446,
+            "reach": 828,
+            "likes": 9,
+            "comments": 1,
+            "saves": 2,
+            "skip_rate": 38.4,
+            "avg_watch_ms": 5170
+          },
+          "stats_latest": {
+            "views": 3301,
+            "reach": 2012,
+            "likes": 13,
+            "comments": 1,
+            "saves": 2,
+            "skip_rate": 41.3,
+            "avg_watch_ms": 5083,
+            "asof": "2026-12-20"
+          }
+        },
+        "5": {
+          "file": "5. bumpy!!! omg haha.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHNQ",
+          "date": "2026-12-11",
+          "time_mt": "07:26",
+          "zernio": "6b18d2692fb96aeeff5164cd",
+          "status": "published",
+          "platforms": [
+            "instagram"
+          ],
+          "stats_dec12": {
+            "views": 200,
+            "reach": 146,
+            "likes": 2,
+            "comments": 0,
+            "saves": 0,
+            "skip_rate": 38.4,
+            "avg_watch_ms": 7056
+          },
+          "stats_latest": {
+            "views": 328,
+            "reach": 255,
+            "likes": 3,
+            "comments": 0,
+            "saves": 0,
+            "skip_rate": 47.5,
+            "avg_watch_ms": 5811,
+            "asof": "2026-12-20"
+          }
+        },
+        "6": {
+          "file": "6. this girl told me i looked ugly today please make me feel better.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHLw",
+          "date": "2026-12-12",
+          "time_mt": "07:51",
+          "zernio": "6b18d26b15b31e406598e888",
+          "status": "published",
+          "platforms": [
+            "instagram"
+          ],
+          "stats_dec15": {
+            "views": 692,
+            "reach": 525,
+            "likes": 4,
+            "comments": 1,
+            "skip_rate": 53.0,
+            "avg_watch_ms": 4926
+          },
+          "stats_latest": {
+            "views": 739,
+            "reach": 567,
+            "likes": 4,
+            "comments": 1,
+            "saves": 0,
+            "skip_rate": 53.5,
+            "avg_watch_ms": 4845,
+            "asof": "2026-12-20"
+          }
+        },
+        "7": {
+          "file": "7. this is my audition for baywatch lol.mp4",
+          "dropbox_id": "id:etyjxrk_8sAAAAAAAAAHNg",
+          "date": "2026-12-13",
+          "time_mt": "07:34",
+          "zernio": "6b18d26e856a954c3304c389",
+          "status": "published",
+          "platforms": [
+            "instagram"
+          ],
+          "stats_dec14": {
+            "views": 158,
+            "reach": 127,
+            "likes": 7,
+            "skip_rate": 42.9
+          },
+          "stats_dec15": {
+            "views": 180,
+            "reach": 147,
+            "likes": 7,
+            "skip_rate": 43.4,
+            "avg_watch_ms": 6474
+          },
+          "stats_latest": {
+            "views": 231,
+            "reach": 188,
+            "likes": 7,
+            "comments": 0,
+            "saves": 0,
+            "skip_rate": 41.5,
+            "avg_watch_ms": 6381,
+            "asof": "2026-12-20"
+          }
+        }
+      },
+      "complete": true
     }
-   },
-   "complete": true
   }
- }
 }
